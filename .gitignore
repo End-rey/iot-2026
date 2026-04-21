@@ -1,0 +1,52 @@
+# Local environment
+.env
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Application data
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary directories
+.tmp/
+.pydeps/
+.edge-profile/
+screenshots/
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.fmt
+*.fot
+*.lof
+*.log
+*.lot
+*.nav
+*.out
+*.run.xml
+*.snm
+*.synctex.gz
+*.toc
+*.xdv
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+articles/
